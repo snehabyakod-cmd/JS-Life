@@ -75,6 +75,13 @@
 
 // console.log(Math.random()*10+1);
 
+// let min = 20
+// let max = 50
+// console.log(Math.floor(Math.random()*(max-min+1))+min);
+
+//! 11.math.absolute
+
+console.log(Math.abs(-10));
 
 
 
