@@ -32,20 +32,20 @@
 // HandleData()
 
 
-let data = fetch('https://api.github.com/users')
-async function handlingfetch(){
-    try{
-        let result = await data
-        let result1=await result.json()
-        console.log(result1);
+// let data = fetch('https://api.github.com/users')
+// async function handlingfetch(){
+//     try{
+//         let result = await data
+//         let result1=await result.json()
+//         console.log(result1);
         
-    }
-    catch (err) {
-        console.log(err);
+//     }
+//     catch (err) {
+//         console.log(err);
         
-    }
-}
-handlingfetch()
+//     }
+// }
+// handlingfetch()
 
 
 // let data = fetch('https://api.github.com/users')
