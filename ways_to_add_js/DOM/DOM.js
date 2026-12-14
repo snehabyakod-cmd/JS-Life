@@ -53,15 +53,15 @@
 // document.body.append(video)
 
 
-let video1 = document.createElement('video');
-video1.setAttribute('src', 'https://www.w3schools.com/html/mov_bbb.mp4');
-video1.setAttribute('controls', '');
-video1.setAttribute('width', '500');
+// let video1 = document.createElement('video');
+// video1.setAttribute('src', 'https://www.w3schools.com/html/mov_bbb.mp4');
+// video1.setAttribute('controls', '');
+// video1.setAttribute('width', '500');
 
-let video2 = document.createElement('video');
-video2.setAttribute('src', 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4');
-video2.setAttribute('controls', '');
-video2.setAttribute('width', '500');
+// let video2 = document.createElement('video');
+// video2.setAttribute('src', 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4');
+// video2.setAttribute('controls', '');
+// video2.setAttribute('width', '500');
 
-document.body.appendChild(video1);
-document.body.appendChild(video2);
+// document.body.appendChild(video1);
+// document.body.appendChild(video2);
